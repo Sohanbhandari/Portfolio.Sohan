@@ -190,7 +190,7 @@ export const portfolioConfig: PortfolioConfig = {
     intro:
       'Full-Stack Developer building full-stack, AI-enabled, blockchain, and enterprise web applications.',
     locationNote: 'Open to software engineering roles & collaborations',
-    portraitImage: null,
+    portraitImage: '/images/profile-sohan.jpg',
     portraitAlt: 'Sohan Bhandari — monochrome retro Macintosh portrait',
     aboutParagraphs: [
       'I am Sohan Bhandari, a Full-Stack Developer focused on building reliable web applications with clean architecture and practical product engineering.',
@@ -261,7 +261,7 @@ export const portfolioConfig: PortfolioConfig = {
       eyebrow: '06 / Contact',
       title: 'Contact',
       description:
-        'Connect via GitHub or LinkedIn, or configure direct email and resume links in the central portfolio config.',
+        'Reach out directly by email, connect on LinkedIn or GitHub, or download my one-page PDF resume.',
       availabilityNote: 'Full-Stack Developer · Open to software engineering roles & collaborations',
     },
   },
@@ -720,12 +720,12 @@ export const portfolioConfig: PortfolioConfig = {
     },
     {
       id: 'odoo-kahe-finalist',
-      period: 'National Hackathon',
+      period: 'June 2026',
       organization: 'Odoo x KAHE National Hackathon',
       role: 'Finalist Achievement',
       locationOrContext: '16-Module ERP System',
       summary:
-        'Reached the finalist stage by building a 16-module ERP system utilizing FastAPI, React, and PostgreSQL.',
+        'Reached the finalist stage by building a 16-module ERP system covering Sales, Purchase, BoM, Manufacturing, Inventory, and Audit Logs using FastAPI, React, and PostgreSQL.',
       kind: 'achievement',
       linkedProjectId: 'odoo-kahe-erp',
     },
@@ -800,12 +800,12 @@ export const portfolioConfig: PortfolioConfig = {
     },
   },
   contact: {
-    email: null,
-    resumeUrl: null,
+    email: 'sohanvinodbhandari@gmail.com',
+    resumeUrl: '/Sohan_Bhandari_Resume.pdf',
     emailHint:
-      'Direct email is configurable in src/config/portfolio.ts (contact.email). Until added, connect via LinkedIn or GitHub.',
+      'Direct email is configurable in src/config/portfolio.ts (contact.email).',
     resumeHint:
-      'Resume download link is configurable in src/config/portfolio.ts (contact.resumeUrl) once the PDF is placed in public/.',
+      'Resume PDF hosted at public/Sohan_Bhandari_Resume.pdf.',
   },
   footer: {
     copyrightYear: '2026',
