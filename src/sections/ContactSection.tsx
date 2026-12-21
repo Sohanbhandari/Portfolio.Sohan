@@ -121,12 +121,12 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
           className="border border-t-4 border-black border-t-accent-ink bg-[#f4efe1] bg-[repeating-linear-gradient(to_bottom,transparent_0_31px,rgba(80,140,200,0.22)_31px_32px)] bg-[position:0_44px] px-4 py-4 text-ink shadow-[3px_3px_0_#000] sm:px-[18px]"
         >
           {activeTab === 'linkedin' && (
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between md:flex-col md:items-start lg:flex-row lg:items-center lg:justify-between">
               <div className="min-w-0">
                 <p className="m-0 text-xs text-ink-2">
                   Professional profile &amp; engineering updates
                 </p>
-                <p className="m-0 mt-1 truncate font-body text-sm font-bold text-ink underline decoration-accent-ink decoration-2 underline-offset-[5px] sm:text-base">
+                <p className="m-0 mt-1 break-all font-body text-sm font-bold text-ink underline decoration-accent-ink decoration-2 underline-offset-[5px] sm:text-base">
                   {social.linkedin.handle}
                 </p>
               </div>
@@ -134,7 +134,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                 href={social.linkedin.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex h-8 w-fit shrink-0 items-center gap-1.5 whitespace-nowrap border border-black bg-accent-ink px-3.5 font-display text-xs font-bold text-paper no-underline shadow-[2px_2px_0_#000] hover:bg-ink"
+                className="inline-flex h-8 w-fit shrink-0 items-center gap-1.5 whitespace-nowrap border border-black bg-accent-ink px-3.5 font-body text-xs font-semibold text-paper no-underline shadow-[2px_2px_0_#000] hover:bg-ink"
               >
                 <span>Open LinkedIn</span>
                 <ExternalPixelIcon size={12} />
@@ -143,12 +143,12 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
           )}
 
           {activeTab === 'github' && (
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between md:flex-col md:items-start lg:flex-row lg:items-center lg:justify-between">
               <div className="min-w-0">
                 <p className="m-0 text-xs text-ink-2">
                   Repositories &amp; engineering codebases
                 </p>
-                <p className="m-0 mt-1 truncate font-body text-sm font-bold text-ink underline decoration-accent-ink decoration-2 underline-offset-[5px] sm:text-base">
+                <p className="m-0 mt-1 break-all font-body text-sm font-bold text-ink underline decoration-accent-ink decoration-2 underline-offset-[5px] sm:text-base">
                   {social.github.handle}
                 </p>
               </div>
@@ -156,7 +156,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                 href={social.github.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex h-8 w-fit shrink-0 items-center gap-1.5 whitespace-nowrap border border-black bg-accent-ink px-3.5 font-display text-xs font-bold text-paper no-underline shadow-[2px_2px_0_#000] hover:bg-ink"
+                className="inline-flex h-8 w-fit shrink-0 items-center gap-1.5 whitespace-nowrap border border-black bg-accent-ink px-3.5 font-body text-xs font-semibold text-paper no-underline shadow-[2px_2px_0_#000] hover:bg-ink"
               >
                 <span>Open GitHub</span>
                 <ExternalPixelIcon size={12} />
@@ -165,11 +165,11 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
           )}
 
           {activeTab === 'email' && (
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-              <div>
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between md:flex-col md:items-start lg:flex-row lg:items-center lg:justify-between">
+              <div className="min-w-0">
                 <p className="m-0 text-xs text-ink-2">Direct email contact</p>
                 {contact.email ? (
-                  <p className="m-0 mt-1 font-body text-base font-bold text-ink underline decoration-accent-ink decoration-2 underline-offset-[5px] sm:text-lg">
+                  <p className="m-0 mt-1 break-all font-body text-sm font-bold text-ink underline decoration-accent-ink decoration-2 underline-offset-[5px] sm:text-base">
                     {contact.email}
                   </p>
                 ) : (
@@ -182,14 +182,14 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                 <div className="flex shrink-0 gap-2">
                   <a
                     href={`mailto:${contact.email}`}
-                    className="inline-flex h-8 items-center gap-1.5 border border-black bg-accent-ink px-3.5 font-display text-xs font-bold text-paper no-underline shadow-[2px_2px_0_#000] hover:bg-ink"
+                    className="inline-flex h-8 items-center gap-1.5 border border-black bg-accent-ink px-3.5 font-body text-xs font-semibold text-paper no-underline shadow-[2px_2px_0_#000] hover:bg-ink"
                   >
                     <span>Write</span>
                   </a>
                   <button
                     type="button"
                     onClick={handleCopyEmail}
-                    className="h-8 cursor-pointer border border-black bg-platinum px-3.5 font-display text-xs font-bold text-ink shadow-[2px_2px_0_#000] hover:bg-ink hover:text-paper"
+                    className="h-8 cursor-pointer border border-black bg-platinum px-3.5 font-body text-xs font-semibold text-ink shadow-[2px_2px_0_#000] hover:bg-ink hover:text-paper"
                   >
                     {copiedEmail ? 'Copied' : 'Copy'}
                   </button>
@@ -199,12 +199,12 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
           )}
 
           {activeTab === 'resume' && (
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-              <div>
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between md:flex-col md:items-start lg:flex-row lg:items-center lg:justify-between">
+              <div className="min-w-0">
                 <p className="m-0 text-xs text-ink-2">One-page PDF resume</p>
                 {contact.resumeUrl ? (
-                  <p className="m-0 mt-1 font-body text-base font-bold text-ink underline decoration-accent-ink decoration-2 underline-offset-[5px] sm:text-lg">
-                    Ready to download
+                  <p className="m-0 mt-1 font-body text-sm font-bold text-ink underline decoration-accent-ink decoration-2 underline-offset-[5px] sm:text-base">
+                    Sohan_Bhandari_Resume.pdf
                   </p>
                 ) : (
                   <p className="m-0 mt-1 text-xs leading-relaxed text-ink">
@@ -215,12 +215,13 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
               {contact.resumeUrl && (
                 <a
                   href={contact.resumeUrl}
+                  download="Sohan_Bhandari_Resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex h-8 w-fit items-center gap-1.5 border border-black bg-accent-ink px-3.5 font-display text-xs font-bold text-paper no-underline shadow-[2px_2px_0_#000] hover:bg-ink"
+                  className="inline-flex h-8 w-fit shrink-0 items-center gap-1.5 whitespace-nowrap border border-black bg-accent-ink px-3.5 font-body text-xs font-semibold text-paper no-underline shadow-[2px_2px_0_#000] hover:bg-ink"
                 >
                   <FilePixelIcon size={12} />
-                  <span>Download resume</span>
+                  <span>Download PDF</span>
                 </a>
               )}
             </div>

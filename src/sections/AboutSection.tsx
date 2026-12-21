@@ -60,7 +60,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
         titleId="about-title"
       />
 
-      <div className="flex flex-col gap-6 sm:flex-row sm:items-start sm:gap-7">
+      <div className="flex flex-col gap-6 sm:flex-row sm:items-start sm:gap-7 md:flex-col lg:flex-row lg:items-start">
         <MacWindow
           title={sections.about.windowTitle}
           className="w-[202px] shrink-0 self-start shadow-none outline outline-1 outline-room-line"
@@ -71,7 +71,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
               src={identity.portraitImage}
               alt={identity.portraitAlt}
               loading="lazy"
-              className="size-full object-cover grayscale contrast-125"
+              className="size-full object-cover object-top grayscale contrast-125"
             />
           ) : (
             <RetroPortraitPlaceholder />
@@ -92,6 +92,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
             {contact.resumeUrl ? (
               <a
                 href={contact.resumeUrl}
+                download="Sohan_Bhandari_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex h-8 items-center gap-2 border border-black bg-paper px-3.5 font-body text-xs font-semibold text-ink no-underline shadow-[2px_2px_0_#000] hover:bg-platinum"

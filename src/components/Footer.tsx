@@ -43,6 +43,7 @@ export const Footer: React.FC = () => {
         {contact.resumeUrl && (
           <a
             href={contact.resumeUrl}
+            download="Sohan_Bhandari_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="text-accent-bright no-underline underline-offset-4 hover:underline"

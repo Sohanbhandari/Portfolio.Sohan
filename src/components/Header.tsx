@@ -103,6 +103,7 @@ export const Header: React.FC<HeaderProps> = ({
           {contact.resumeUrl ? (
             <a
               href={contact.resumeUrl}
+              download="Sohan_Bhandari_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 font-body text-[13px] font-semibold text-ink underline decoration-accent-ink decoration-2 underline-offset-4 hover:decoration-ink"
@@ -232,10 +233,11 @@ export const Header: React.FC<HeaderProps> = ({
             {contact.resumeUrl ? (
               <a
                 href={contact.resumeUrl}
+                download="Sohan_Bhandari_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={handleNavClick}
-                className="inline-flex items-center gap-1 border border-black bg-platinum px-3 py-1.5 font-display text-xs font-bold text-ink no-underline"
+                className="inline-flex items-center gap-1 border border-black bg-platinum px-3 py-1.5 font-body text-xs font-semibold text-ink no-underline"
               >
                 {navigation.resumeLabel}
               </a>

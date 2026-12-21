@@ -264,8 +264,8 @@ export const WorkSection: React.FC<WorkSectionProps> = ({
                 onBlur={() => onHoverProject(null)}
                 className="group relative before:absolute before:inset-0 before:bg-accent-ink before:content-['']"
               >
-                <div className="relative flex flex-col border border-black bg-paper text-ink outline outline-1 outline-room-line transition-transform duration-200 ease-soft group-hover:-translate-x-1.5 group-hover:-translate-y-1.5 group-hover:outline-transparent sm:grid sm:grid-cols-[152px_minmax(0,1fr)]">
-                  <div className="relative border-b border-black bg-platinum p-2 sm:border-r sm:border-b-0">
+                <div className="relative flex flex-col border border-black bg-paper text-ink outline outline-1 outline-room-line transition-transform duration-200 ease-soft group-hover:-translate-x-1.5 group-hover:-translate-y-1.5 group-hover:outline-transparent sm:grid sm:grid-cols-[152px_minmax(0,1fr)] md:flex md:flex-col lg:grid">
+                  <div className="relative border-b border-black bg-platinum p-2 sm:border-r sm:border-b-0 md:border-r-0 md:border-b lg:border-r lg:border-b-0">
                     <div className="relative flex h-full min-h-[104px] flex-col justify-between overflow-hidden border border-black bg-room p-2.5 text-on-room crt-scanlines">
                       {project.image ? (
                         <img
@@ -297,7 +297,7 @@ export const WorkSection: React.FC<WorkSectionProps> = ({
                     </div>
                   </div>
 
-                  <div className="flex min-w-0 flex-col justify-center gap-2.5 border-t-[6px] border-accent-ink p-4 sm:border-t-0 sm:border-l-[6px]">
+                  <div className="flex min-w-0 flex-col justify-center gap-2.5 border-t-[6px] border-accent-ink p-4 sm:border-t-0 sm:border-l-[6px] md:border-t-[6px] md:border-l-0 lg:border-t-0 lg:border-l-[6px]">
                     <div className="flex items-start justify-between gap-2">
                       <h4 className="m-0 font-display text-lg leading-snug font-bold text-ink">
                         {project.title}

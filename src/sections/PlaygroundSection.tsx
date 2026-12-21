@@ -70,12 +70,12 @@ export const PlaygroundSection: React.FC<PlaygroundSectionProps> = ({
               key={entry.id}
               className="border border-black bg-paper text-ink outline outline-1 outline-room-line"
             >
-              <div className="flex flex-col sm:grid sm:grid-cols-[152px_minmax(0,1fr)_auto] sm:items-center">
-                <div className="self-stretch border-b border-black bg-platinum p-2 sm:border-r sm:border-b-0">
+              <div className="flex flex-col sm:grid sm:grid-cols-[152px_minmax(0,1fr)_auto] sm:items-center md:flex md:flex-col md:items-stretch lg:grid lg:items-center">
+                <div className="self-stretch border-b border-black bg-platinum p-2 sm:border-r sm:border-b-0 md:border-r-0 md:border-b lg:border-r lg:border-b-0">
                   <CartridgeArt entry={entry} />
                 </div>
 
-                <div className="flex min-w-0 flex-col justify-center gap-1 self-stretch border-t-[6px] border-accent-ink px-4 py-3 sm:border-t-0 sm:border-l-[6px]">
+                <div className="flex min-w-0 flex-col justify-center gap-1 self-stretch border-t-[6px] border-accent-ink px-4 py-3 sm:border-t-0 sm:border-l-[6px] md:border-t-[6px] md:border-l-0 lg:border-t-0 lg:border-l-[6px]">
                   <div className="flex flex-wrap items-center gap-2">
                     <h3 className="m-0 font-display text-[17px] leading-6 font-bold text-ink">
                       {entry.title}
@@ -89,7 +89,7 @@ export const PlaygroundSection: React.FC<PlaygroundSectionProps> = ({
                   </p>
                 </div>
 
-                <div className="px-4 pb-3 sm:py-0 sm:pr-4 sm:pl-2">
+                <div className="px-4 pb-3 sm:py-0 sm:pr-4 sm:pl-2 md:pb-3 md:pl-4 lg:py-0 lg:pr-4 lg:pl-2">
                   <button
                     type="button"
                     aria-expanded={isOpen}

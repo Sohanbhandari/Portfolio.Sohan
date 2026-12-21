@@ -615,6 +615,14 @@ const WorkshopHardware: React.FC<{
       window.open(portfolioConfig.social.github.url, '_blank', 'noopener,noreferrer');
       return;
     }
+    if (activeContactTab === 'email' && portfolioConfig.contact.email) {
+      window.location.href = `mailto:${portfolioConfig.contact.email}`;
+      return;
+    }
+    if (activeContactTab === 'resume' && portfolioConfig.contact.resumeUrl) {
+      window.open(portfolioConfig.contact.resumeUrl, '_blank', 'noopener,noreferrer');
+      return;
+    }
     const order: ContactTabId[] = ['linkedin', 'github', 'email', 'resume'];
     const next =
       order[(order.indexOf(activeContactTab) + 1) % order.length] ?? 'linkedin';

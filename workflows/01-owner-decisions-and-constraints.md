@@ -15,12 +15,13 @@ These rules reflect explicit decisions made by **Sohan Bhandari** during the por
 ## 2. Content Removals & Truthfulness
 
 - **No "Instructor" / Teaching Copy**: Per explicit owner instruction, removed `"Instructor"` from the role, bio, posters, Mac screen texture, meta tags, Contact tab caption, and sections, and removed all teaching / `Naaz` / `Hubballi` experience wording. Keep the identity strictly `Full-Stack Developer`.
-- **Configurable Null Slots (Never Fabricate)**:
-  - `portfolioConfig.contact.email`: stays `null` until Sohan supplies a verified email address.
-  - `portfolioConfig.contact.resumeUrl`: stays `null` until an actual PDF is placed in `public/`.
-  - `portfolioConfig.identity.portraitImage` & project `.image` screenshots: keep `null` (using the monochrome pixel portrait / Mac architecture schematics) until authentic screenshots/photos are supplied.
+- **Owner-Supplied Assets & Verified Contact Slots**:
+  - `portfolioConfig.contact.email`: `'sohanvinodbhandari@gmail.com'`
+  - `portfolioConfig.contact.resumeUrl`: `'/Sohan_Bhandari_Resume.pdf'` (`public/Sohan_Bhandari_Resume.pdf`)
+  - `portfolioConfig.identity.portraitImage`: `'/images/profile-sohan.jpg'` (`public/images/profile-sohan.jpg`)
+  - Project `.image` screenshots: keep `null` (using Mac architecture schematics) until owner-supplied screenshots are added.
   - `portfolioConfig.playground`: keep 5 cartridge-inspired configurable placeholder slots (`placeholder slot`); do not invent fake playable games, high scores, or leaderboards.
-  - Project statuses (`EstateX`, `RoamRadar`, `StackVeda`, `Sprinkster`, `GPS Finder`, `Odoo x KAHE National Hackathon` 16-module ERP finalist, `Multi-Tenant Learning & Coaching SaaS` scaffold stage): keep truthful without fabricated metrics or launch dates.
+  - Project statuses (`EstateX`, `RoamRadar`, `StackVeda`, `Sprinkster`, `GPS Finder`, `Odoo x KAHE National Hackathon` 16-module ERP finalist, `Multi-Tenant Learning & Coaching SaaS` scaffold stage): keep truthful without fabricated metrics or unverified URLs.
 
 ## 3. Uncluttered UI & Typography Rules
 

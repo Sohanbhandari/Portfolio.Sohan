@@ -369,15 +369,15 @@ export function createMacScreenTexture({
     ctx.fillText(`Active Tab : ${activeContactTab.toUpperCase()}`, wx + 18, wy + 96);
     ctx.fillStyle = '#4a4744';
     ctx.font = '12px "IBM Plex Mono", monospace';
-    ctx.fillText(
+    const contactDisplay =
       activeContactTab === 'github'
         ? portfolioConfig.social.github.handle
         : activeContactTab === 'linkedin'
           ? portfolioConfig.social.linkedin.handle
-          : 'Configurable in portfolio.ts',
-      wx + 18,
-      wy + 124
-    );
+          : activeContactTab === 'email'
+            ? (portfolioConfig.contact.email ?? 'Configurable')
+            : (portfolioConfig.contact.resumeUrl ? 'Sohan_Bhandari_Resume.pdf' : 'Configurable');
+    ctx.fillText(contactDisplay.slice(0, 34), wx + 18, wy + 124);
     ctx.fillStyle = '#007070';
     ctx.fillRect(wx + 18, wy + 188, 202, 34);
     ctx.strokeStyle = '#111111';
@@ -669,11 +669,11 @@ export function createContactCardTexture(
   } else if (activeTab === 'email') {
     caption = 'Direct email contact';
     value = email ?? 'Configure in portfolio.ts';
-    cta = email ? 'WRITE ->' : 'CONFIG SLOT';
+    cta = email ? 'WRITE EMAIL ->' : 'CONFIG SLOT';
   } else if (activeTab === 'resume') {
     caption = 'One-page PDF resume';
-    value = resumeUrl ?? 'Configure in portfolio.ts';
-    cta = resumeUrl ? 'DOWNLOAD ->' : 'CONFIG SLOT';
+    value = resumeUrl ? 'Sohan_Bhandari_Resume.pdf' : 'Configure in portfolio.ts';
+    cta = resumeUrl ? 'DOWNLOAD PDF ->' : 'CONFIG SLOT';
   }
 
   ctx.fillStyle = '#4a4744';
@@ -681,10 +681,10 @@ export function createContactCardTexture(
   ctx.fillText(caption, 24, 104);
 
   ctx.fillStyle = '#111111';
-  ctx.font = 'bold 22px "IBM Plex Mono", monospace';
-  ctx.fillText(value.slice(0, 32), 24, 142);
+  ctx.font = value.length > 24 ? 'bold 18px "IBM Plex Mono", monospace' : 'bold 22px "IBM Plex Mono", monospace';
+  ctx.fillText(value.slice(0, 36), 24, 142);
   ctx.fillStyle = '#007070';
-  ctx.fillRect(24, 148, Math.min(460, value.length * 13), 3);
+  ctx.fillRect(24, 148, Math.min(460, value.length * (value.length > 24 ? 11 : 13)), 3);
 
   ctx.fillStyle = '#007070';
   ctx.fillRect(24, 188, 206, 44);
